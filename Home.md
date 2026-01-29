@@ -148,6 +148,7 @@ Branch Strategy
 
 > Date: 2026-01-21
 > Status: Accepted
+
 > Decision:
 > Use SpringDoc (Swagger).
 
