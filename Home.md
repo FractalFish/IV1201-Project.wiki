@@ -106,7 +106,7 @@ Branch Strategy
 > Status: Accepted
 
 > Decision:
-> Use Trello.
+> Use Githubs kanban board.
 
 > Description:
 > Provides a visual Kanban board.
