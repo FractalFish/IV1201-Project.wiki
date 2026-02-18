@@ -154,3 +154,14 @@ Branch Strategy
 
 > Description:
 > Automatically generates API documentation to support project handover (Task 19).
+
+**End-to-End testing**
+
+> Date: 2026-02-17
+> Status: Accepted
+
+> Decision:
+> Use MockMvc instead of Selenium.
+
+> Description:
+> Changed decision of using Selenium, Mockmvc is simpler to use and does not require browsers.
