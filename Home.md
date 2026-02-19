@@ -155,13 +155,24 @@ Branch Strategy
 > Description:
 > Automatically generates API documentation to support project handover (Task 19).
 
+**Testing**
+
+> Date: 2026-02-17
+> Status: Accepted
+
+> Decision:
+> Use JUnit 5 and Mockito for backend unit tests, MockMvc for integration testing and H2 database for test execution.
+
+> Description:
+> JUnit is the standard testing framework. Mockito allows unit testing of service layer. MockMvc allows testing of HTTP endpoints without using a browser. H2 allows tests without using PostgreSQL.
+
 **End-to-End testing**
 
 > Date: 2026-02-17
 > Status: Accepted
 
 > Decision:
-> Use MockMvc instead of Selenium.
+> Use MockMvc for end to end intergration tests. Selenium is only used for browser testing. 
 
 > Description:
-> Changed decision of using Selenium, Mockmvc is simpler to use and does not require browsers.
+> MockMvc is simpler than Selenium and does not require browser drivers and is faster for testing HTTP endpoints. Selenium is however better for browser testing.
