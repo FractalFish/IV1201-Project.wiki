@@ -176,3 +176,13 @@ Branch Strategy
 
 > Description:
 > MockMvc is simpler than Selenium and does not require browser drivers and is faster for testing HTTP endpoints. Selenium is however better for browser testing.
+
+**Logging**
+
+> Date: 2026-02-17
+> Status: Accepted
+
+> Decision: Use SLF4J with Logback for application logging, with file-based output and rolling policies.
+
+> Description: SLF4J with Logback is included via Spring Boot. Logs are written to logs/recruitment-app.log. Log levels are configured 
+per environment: DEBUG for development, INFO/WARN for production and tests.
