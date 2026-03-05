@@ -147,7 +147,7 @@ Branch Strategy
 **API Documentation**
 
 > Date: 2026-01-21
-> Status: Accepted
+> Status: Status: Deprecated (2026-03-05)
 
 > Decision:
 > Use SpringDoc (Swagger).
