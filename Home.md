@@ -142,14 +142,14 @@ Format: **Decision area** → **Date / Status** → **Decision** → **Descripti
 > Status: Accepted
 >
 > Decision:
-> Use email-based verification with time-limited tokens (24h) to allow legacy 
+> Use email-based verification with time limited tokens (24h) to allow legacy 
 > users to claim their accounts and set new credentials.
 >
 > Description:
 > Applicants from the old system exist with an email but no password. 
 > A token based email verification flow lets them prove email ownership 
 > and set a username and password. Email sending is simulated (logged to console) since the database 
-> contains fictional email addresses.
+> contains fake email addresses.
 
 ---
 
