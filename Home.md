@@ -125,7 +125,8 @@ Format: **Decision area** → **Date / Status** → **Decision** → **Descripti
 
 ## Security
 
-> Date: 2026-01-21  
+> Date: 2026-01-21
+>
 > Status: Accepted  
 >
 > Decision:  
