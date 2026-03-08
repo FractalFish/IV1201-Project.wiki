@@ -136,6 +136,23 @@ Format: **Decision area** → **Date / Status** → **Decision** → **Descripti
 
 ---
 
+## Legacy User Account Claiming
+
+> Date: 2026-03-09
+> Status: Accepted
+>
+> Decision:
+> Use email-based verification with time-limited tokens (24h) to allow legacy 
+> users to claim their accounts and set new credentials.
+>
+> Description:
+> Applicants from the old system exist with an email but no password. 
+> A token based email verification flow lets them prove email ownership 
+> and set a username and password. Email sending is simulated (logged to console) since the database 
+> contains fictional email addresses.
+
+---
+
 ## Task Management
 
 > Date: 2026-01-21  
